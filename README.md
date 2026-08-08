@@ -5,7 +5,7 @@
   </picture>
 </p>
 
-<p align="center"><b>2026</b> &nbsp;|&nbsp; <a href="https://arxiv.org/abs/2607.02090">Paper</a> &nbsp;|&nbsp; <a href="https://github.com/ULiege-VIULab/tcg-ar/releases/latest">⬇ Download the app (Windows)</a> &nbsp;|&nbsp; <a href="https://youtu.be/Gn59g8xKbtk">Game demo ▶</a> &nbsp;|&nbsp; <a href="https://youtu.be/s2vnQ3FTKEw">Interface demo ▶</a></p>
+<p align="center"><b>2026</b> &nbsp;|&nbsp; <a href="https://arxiv.org/abs/2607.02090">Paper</a> &nbsp;|&nbsp; <a href="https://github.com/ULiege-VIULab/tcg-ar/releases/latest">⬇ Download the app (Windows)</a> &nbsp;|&nbsp; <a href="https://discord.gg/dHmn2mutED">💬 Discord</a> &nbsp;|&nbsp; <a href="https://youtu.be/Gn59g8xKbtk">Game demo ▶</a> &nbsp;|&nbsp; <a href="https://youtu.be/s2vnQ3FTKEw">Interface demo ▶</a></p>
 
 <img src="docs/figures/teaser.png" width="900">
 
@@ -50,6 +50,7 @@ chips, or instrumented surfaces.
 - [4. Reproduce the paper](#4-reproduce-the-paper)
 - [Embedding cache](#embedding-cache)
 - [Configuration](#configuration)
+- [Community & support](#community--support)
 - [License](#license)
 - [Citation](#citation)
 
@@ -170,6 +171,9 @@ the downloaded data for a future reinstall).
 
 **Version history:** see the [changelog](CHANGELOG.md) and the
 [Releases page](https://github.com/ULiege-VIULab/tcg-ar/releases).
+
+**Questions or problems?** Join our [Discord](https://discord.gg/dHmn2mutED) —
+ask in English or French and we'll help you get set up. 💬
 
 Everything below this point is for **developers** who want to set up the
 environment manually, retrain the models, or reproduce the paper.
@@ -443,6 +447,13 @@ Set through environment variables (read by `core/config.py`). In PowerShell use
 - `PTCG_IDENTIFICATION_METHOD`: `arcface` (default) or `triplet`.
 - `POKEMON_TCG_API_KEY`: free key from <https://dev.pokemontcg.io>, only for building databases.
 - `PTCG_PROFILE`: set to `1` to print per-stage timing / stream drop-rate diagnostics during inference.
+
+---
+
+## Community & support
+Have a question, hit a problem, or want to share your setup? **Join our
+[Discord](https://discord.gg/dHmn2mutED)** 💬 — you can ask in **English or French**
+and we're happy to help (installation, usage, or the research behind it).
 
 ---
 
